@@ -39,15 +39,6 @@ I'm Divyanshi, a B.Tech Computer Science & AI student focused on building real A
 
 ---
 
-### <img src="https://api.iconify.design/lucide/activity.svg?color=%238b949e" height="20" align="center"/> Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divyanshi-sachan/divyanshi-sachan/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/divyanshi-sachan/divyanshi-sachan/output/snake.svg" alt="snake eating contributions"/>
-</picture>
-
----
-
 <p align="center">
   <a href="https://linkedin.com/in/yourprofile">LinkedIn</a> ·
   <a href="https://yourportfolio.com">Portfolio</a>
