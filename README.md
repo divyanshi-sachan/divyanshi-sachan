@@ -1,96 +1,61 @@
-<!-- Banner / Greeting -->
-<h1 align="center">Hey 👋, I'm Divyanshi Sachan</h1>
-<h3 align="center">Aspiring AI/ML Engineer | Full Stack Developer | DSA Enthusiast | Tech Explorer 🚀</h3>
+## Hi, I'm Divyanshi 👋
 
-<!-- Profile Picture -->
-<div align="center" style="width:100%; overflow:hidden;">
-  <img src="image.png" alt="Divyanshi Sachan" style="width:100%; height:350px; object-fit:cover;" />
-</div>
+**AI/ML engineer & full-stack developer.** B.Tech in Computer Science & AI.
 
+I build things where machine learning meets real systems: legal and financial document AI, security benchmarks for LLM agents, and the backend infrastructure that keeps it all running.
 
 ---
 
-## 👩‍💻 About Me
-- 🎓 I’m pursuing **B.Tech in Computer Science and AI**  
-- 🌱 Currently learning **AI/ML, Backend Development, and UI/UX**  
-- 💡 I love solving **DSA problems** & building **creative apps**  
-- 🎨 Apart from tech, I enjoy **poetry, mandala art, and exploring human behavior**  
-- 🔭 I’m working on: **AI Content Generator SaaS & Journaling App**  
+### Featured work
+
+**[Agastya](https://github.com/divyanshi-sachan/Agastya)**: AI contract analysis
+Digitizes legal documents, extracts and classifies clauses, and scores risk. It pairs deep learning for semantic understanding with Bayesian reasoning, so every risk flag comes with an explanation.
+`Python` `PyTorch` `NLP` `Bayesian ML`
+
+**[AgentShield](https://github.com/divyanshi-sachan/AgentShield)**: security benchmark for LLM agents
+Tests prompt injection, unauthorized tool use and cross-agent attacks using sandboxed agents, canary secrets and defense gateways. It measures attack success, how far injections spread, and how much defenses disrupt legitimate tasks.
+`Python` `LLM Security` `Agents`
+
+**[FinEvidence](https://github.com/divyanshi-sachan/finevidence)**: evidence-grounded financial QA
+NLP research on financial document understanding and numerical reasoning over FinQA, with answers grounded in cited evidence.
+`Python` `NLP` `FinQA`
+
+**[PulseGate](https://github.com/divyanshi-sachan/PulseGate)**: self-hostable API gateway
+Routing, API-key auth, rate limiting, caching, retries, timeouts, circuit breakers and observability in one lightweight gateway.
+`TypeScript` `Node.js` `Redis`
+
+**[LexVault](https://github.com/divyanshi-sachan/Lexvault-Architecture-)**: legal knowledge platform
+System architecture for a legal document vault and retrieval platform.
+`System Design` `RAG`
+
+**[SiteForge AI](https://github.com/divyanshi-sachan/SiteForge_AI)**: AI website builder · [live](https://siteforge-ai-opal.vercel.app)
+Describe a site in plain language and get a working, editable web app.
+`TypeScript` `LLMs` `Vercel`
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [CPU Scheduling Visualizer](https://github.com/divyanshi-sachan/CPU-Scheduling-Visualizer): interactive OS scheduling algorithms · [live](https://cpu-scheduling-visualizer-seven.vercel.app)
+- [Long-Context Problems in LLMs](https://github.com/divyanshi-sachan/Long-Context-Problems-In-LLM-s): experiments on long-context failure modes
+- [FlowScrape](https://github.com/divyanshi-sachan/FlowScrape): visual workflow-based web scraper
+- [Prime Group](https://github.com/divyanshi-sachan/Prime-Group): matrimonial platform · [live](https://prime-group-pi.vercel.app/)
+- [DSA](https://github.com/divyanshi-sachan/DataStructuresAndAlgorithm): data structures & algorithms practice
+
+</details>
 
 ---
 
-## 🛠 Tech Stack
+### Toolkit
 
-### 🚀 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### 🖼 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node-dot-js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-
-### 🛢 Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Neon](https://img.shields.io/badge/NeonDB-000000?style=for-the-badge)
-
-### 🔧 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+**ML / AI:** Python · PyTorch · Hugging Face · scikit-learn · LLM agents & evals
+**Backend:** Node.js · TypeScript · Express · PostgreSQL · MongoDB · Redis
+**Frontend:** React · Next.js · Tailwind CSS
+**Other:** C++ · Java · Git · Docker · Vercel
 
 ---
 
-## 🔗 Let's Connect
-<p align="center">
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/yourprofile"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://instagram.com/yourprofile"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-</p>
+### Elsewhere
 
----
+[LinkedIn](https://linkedin.com/in/yourprofile) · [Portfolio](https://yourportfolio.com)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyanshi-sachan&theme=radical" height="180"/>
-</p>
-
----
-
-## 🌟 Interests
-- 🧠 Artificial Intelligence & Machine Learning  
-- 💻 Full Stack Web Development  
-- 🎨 UI/UX Design & Creative Coding  
-- 📚 Competitive Programming (DSA)  
-- 🛠 Building SaaS apps & open-source projects  
-
----
-
-## 🚀 Projects
-
-| Project | Description | Tech Stack | Link |
-|---------|-------------|------------|------|
-| **Journaling App** | Digital journaling app with themes, AI writing, doodles, and community journal | Next.js, MongoDB, Drizzle, Prisma | [Repo](#) |
-| **AI Content Generator** | SaaS app for repurposing blogs & videos into social media content | React, Node.js, OpenAI API | [Repo](#) |
-| **Rideshare App** | Carpooling app with auth and ride-sharing features | React, Clerk | [Repo](#) |
-
----
-
-## ✨ Fun Animation
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Welcome+to+my+GitHub+Profile!;I+love+building+cool+things+%F0%9F%9A%80;AI+%7C+ML+%7C+Full+Stack+Dev+%7C+DSA"/>
-</p>
-
----
-
-⭐️ From [DivyanshiSachan](https://github.com/divyanshi-sachan)
+<sub>Outside of code: poetry, mandala art, and figuring out why people do what they do.</sub>
